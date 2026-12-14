@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../django_blog/.venv"
+		},
+		{
+			"path": "../django_blog/.vscode"
+		},
+		{
+			"path": "../django_blog/blog"
+		},
+		{
+			"path": "../django_blog/core"
+		}
+	],
+	"settings": {}
+}
